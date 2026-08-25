@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Blog</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 1.5rem 2rem;
+            border-bottom: 2px solid #38bdf8;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #38bdf8;
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        .post-card {
+            background-color: #1e293b;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid #334155;
+        }
+
+        .post-tag {
+            background-color: #0284c7;
+            color: #fff;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        .post-card h2 {
+            margin: 0.8rem 0;
+            color: #f8fafc;
+        }
+
+        .post-card p {
+            color: #94a3b8;
+            margin-bottom: 1rem;
+        }
+
+        .read-more {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        sidebar {
+            background-color: #1e293b;
+            border-radius: 8px;
+            padding: 1.5rem;
+            height: fit-content;
+            border: 1px solid #334155;
+        }
+
+        sidebar h3 {
+            color: #f8fafc;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.5rem;
+        }
+
+        sidebar ul {
+            list-style: none;
+        }
+
+        sidebar li {
+            margin-bottom: 0.8rem;
+        }
+
+        sidebar a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        sidebar a:hover {
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #1e293b;
+            color: #64748b;
+            margin-top: 3rem;
+            border-top: 1px solid #334155;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>&lt;TechBlog /&gt;</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Artigos</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <article class="post-card">
+                <span class="post-tag">Inteligência Artificial</span>
+                <h2>O Futuro do Desenvolvimento com IA</h2>
+                <p>Como as novas ferramentas de assistentes de código estão mudando a rotina dos programadores e o que esperar dos próximos anos...</p>
+                <a href="#" class="read-more">Ler mais &rarr;</a>
+            </article>
+
+            <article class="post-card">
+                <span class="post-tag">Desenvolvimento Web</span>
+                <h2>Por que aprender HTML, CSS e JavaScript puro?</h2>
+                <p>Antes de pular direto para frameworks modernos, dominar os fundamentos da web continua sendo a melhor estratégia para sua carreira...</p>
+                <a href="#" class="read-more">Ler mais &rarr;</a>
+            </article>
+
+            <article class="post-card">
+                <span class="post-tag">Gadgets</span>
+                <h2>Análise: Vale a pena investir em Monitores Ultrawide?</h2>
+                <p>Testamos a produtividade e o desempenho em jogos para ver se a tela extra realmente justifica o investimento...</p>
+                <a href="#" class="read-more">Ler mais &rarr;</a>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Categorias</h3>
+            <ul>
+                <li><a href="#"># Programação</a></li>
+                <li><a href="#"># Inteligência Artificial</a></li>
+                <li><a href="#"># Hardware & Gadgets</a></li>
+                <li><a href="#"># Carreira Tech</a></li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">Sobre o Blog</h3>
+            <p style="color: #94a3b8; font-size: 0.9rem;">
+                Espaço dedicado a compartilhar novidades, tutoriais e análises do universo da tecnologia e programação.
+            </p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 TechBlog. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
